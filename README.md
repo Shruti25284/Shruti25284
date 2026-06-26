@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**Shruti25284/Shruti25284** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student passionate about Data Science, Machine Learning, and Artificial Intelligence.
 
-Here are some ideas to get you started:
+🚀 About Me
+🌱 Currently learning Data Science, Machine Learning, SQL, Power BI, and Python
+💻 Building projects to strengthen my problem-solving and analytical skills
+👯 Open to collaborating on Data Science and Python projects
+🤔 Exploring real-world applications of AI and data analytics
+💬 Ask me about Python, SQL, Power BI, and Data Science
+📫 Reach me at: kale02142@gmail.com
+🛠️ Tech Stack
+Languages: Python, SQL, C, Javascript
+Data Science: Pandas, NumPy, Matplotlib, Scikit-learn
+Tools: Power BI, Git, GitHub, VS Code, Jupyter Notebook
+📚 Currently Focusing On
+Machine Learning
+Data Visualization
+Data Analysis
+Git & GitHub
+Building impactful projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ Always learning, building, and growing one project at a time.
